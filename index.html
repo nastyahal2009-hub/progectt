@@ -199,6 +199,35 @@
         </section>
     </main>
 
+    <section class="py-5 bg-body-tertiary">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 col-xl-7">
+                    <div class="text-center mb-4">
+                        <h2 class="display-6 fw-bold">Напишіть нам</h2>
+                        <p class="text-body-secondary mb-0">Залиште повідомлення — будемо раді допомогти.</p>
+                    </div>
+                    <form action="mailto:hello@example.com" method="post" enctype="text/plain"
+                        class="bg-white p-4 p-md-5 rounded-4 shadow-sm">
+                        <div class="mb-3">
+                            <label for="contactName" class="form-label">Ваше ім’я</label>
+                            <input type="text" class="form-control" id="contactName" name="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="contactEmail" class="form-label">Електронна пошта</label>
+                            <input type="email" class="form-control" id="contactEmail" name="email" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="contactMessage" class="form-label">Повідомлення</label>
+                            <textarea class="form-control" id="contactMessage" name="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary px-4">Надіслати повідомлення</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <footer class="bg-dark text-light pt-5 pb-4">
         <div class="container">
             <div class="row g-4 pb-4">
